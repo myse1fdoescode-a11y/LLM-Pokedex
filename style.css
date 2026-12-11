@@ -440,6 +440,7 @@ main {
 
 .help:not(.initial) {
     display: none;
+    background-color: rgba(0, 0, 0,.08);
     &.active {
         button {
             display: inline-block;

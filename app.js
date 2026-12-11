@@ -646,6 +646,8 @@ exitHelpBtn.addEventListener('click', () => {
 
 const helpBtn = document.getElementById("help")
 helpBtn.addEventListener('click', () => {
+    
+    if (help.element.classList.contains('initial')) return
     help.isActive = true
     help.element.classList.toggle('active',true)
 })
